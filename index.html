@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grogger! - Purim Noisemaker App</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #5a2d82, #2d1654);
+            color: white;
+            min-height: 100vh;
+        }
+        .container { max-width: 700px; margin: 0 auto; padding: 40px 20px; }
+        h1 { font-size: 2.5em; text-align: center; margin-bottom: 10px; }
+        h2 { font-size: 1.5em; margin-top: 40px; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.2); padding-bottom: 8px; }
+        .subtitle { text-align: center; color: rgba(255,255,255,0.7); font-size: 1.1em; margin-bottom: 30px; }
+        .emoji { font-size: 4em; text-align: center; margin: 20px 0; }
+        p, li { line-height: 1.7; color: rgba(255,255,255,0.9); margin-bottom: 12px; }
+        ul { padding-left: 20px; }
+        a { color: #ffcc00; }
+        .card { background: rgba(255,255,255,0.1); border-radius: 16px; padding: 24px; margin: 20px 0; }
+        .footer { text-align: center; margin-top: 60px; color: rgba(255,255,255,0.4); font-size: 0.9em; }
+        .nav { text-align: center; margin-bottom: 30px; }
+        .nav a { color: rgba(255,255,255,0.6); text-decoration: none; margin: 0 15px; }
+        .nav a:hover { color: white; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="emoji">🪘</div>
+        <h1>Grogger!</h1>
+        <p class="subtitle">The Purim Noisemaker App &bull; רעשן</p>
+
+        <div class="nav">
+            <a href="#about">About</a>
+            <a href="#support">Support</a>
+            <a href="#privacy">Privacy Policy</a>
+        </div>
+
+        <div class="card" id="about">
+            <h2>About Grogger!</h2>
+            <p>Make noise together when Haman's name is read during the Megillah! One person hosts a room at the synagogue, and everyone nearby joins in. When the host presses the button, all phones make noise together!</p>
+            <p>עשו רעש כשקוראים את שם המן! אחד מארח חדר בבית הכנסת, וכולם בסביבה מצטרפים.</p>
+        </div>
+
+        <h2 id="support">Support</h2>
+        <p>Having trouble with Grogger!? Here's how to get help:</p>
+        <ul>
+            <li><strong>App not finding rooms?</strong> Make sure Location Services are enabled for Grogger in your iPhone Settings.</li>
+            <li><strong>No sound?</strong> Check that your phone isn't on silent mode and volume is turned up.</li>
+            <li><strong>Can't create a room?</strong> You can only have one active room at a time. Delete any existing rooms first.</li>
+        </ul>
+        <p>For additional support, email: <a href="mailto:grogger.app@gmail.com">grogger.app@gmail.com</a></p>
+
+        <h2 id="privacy">Privacy Policy</h2>
+        <p><em>Last updated: February 27, 2026</em></p>
+
+        <div class="card">
+            <p><strong>Grogger!</strong> ("the App") is committed to protecting your privacy. This policy explains what data we collect and how we use it.</p>
+
+            <h3 style="margin-top:16px; margin-bottom:8px;">Data We Collect</h3>
+            <ul>
+                <li><strong>Location data:</strong> Used only to find nearby rooms and enable geofencing. Your location is stored temporarily in our database when you create a room, so nearby participants can find it. It is deleted when the room is deleted.</li>
+                <li><strong>Device identifier:</strong> A random anonymous ID is generated on your device to identify you as a host or participant. This is not linked to your Apple ID or any personal information.</li>
+            </ul>
+
+            <h3 style="margin-top:16px; margin-bottom:8px;">Data We Do NOT Collect</h3>
+            <ul>
+                <li>No names, email addresses, or personal information</li>
+                <li>No contacts or phone numbers</li>
+                <li>No tracking or analytics</li>
+                <li>No advertising identifiers</li>
+                <li>No data shared with third parties</li>
+            </ul>
+
+            <h3 style="margin-top:16px; margin-bottom:8px;">Third-Party Services</h3>
+            <p>The App uses <strong>Google Firebase Realtime Database</strong> to synchronize room data between devices. Firebase's privacy policy can be found at <a href="https://firebase.google.com/support/privacy" target="_blank">firebase.google.com/support/privacy</a>.</p>
+
+            <h3 style="margin-top:16px; margin-bottom:8px;">Data Retention</h3>
+            <p>Room data is temporary and is deleted when rooms are removed by the host or through routine cleanup. No persistent user profiles are maintained on our servers.</p>
+
+            <h3 style="margin-top:16px; margin-bottom:8px;">Children's Privacy</h3>
+            <p>The App does not knowingly collect any personal information from children. The App is suitable for all ages (rated 4+).</p>
+
+            <h3 style="margin-top:16px; margin-bottom:8px;">Contact</h3>
+            <p>If you have questions about this privacy policy, contact us at <a href="mailto:grogger.app@gmail.com">grogger.app@gmail.com</a>.</p>
+        </div>
+
+        <div class="footer">
+            <p>© 2026 Grogger! App &bull; חג פורים שמח! 🎭</p>
+        </div>
+    </div>
+</body>
+</html>
